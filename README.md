@@ -8,7 +8,7 @@
 
 Python **3.11+** · Windows / Linux / macOS · CLI + local API · [MIT](LICENSE)
 
-[![CI](https://github.com/rvnsre/medresearch-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/rvnsre/medresearch-cli/actions/workflows/ci.yml)
+[![CI](https://github.com/rvnsre/Medical-CLI/actions/workflows/ci.yml/badge.svg)](https://github.com/rvnsre/Medical-CLI/actions/workflows/ci.yml)
 
 [Quick start](#quick-start) · [Review workflow](#review-workflow) · [Platforms](#platforms-and-requirements) · [Documentation](#documentation)
 
@@ -37,8 +37,8 @@ Every accepted AI relationship carries an exact document quote/page reference an
 ## Quick start
 
 ```bash
-git clone https://github.com/rvnsre/medresearch-cli.git
-cd medresearch-cli
+git clone https://github.com/rvnsre/Medical-CLI.git
+cd Medical-CLI
 ```
 
 <details open>
@@ -46,8 +46,8 @@ cd medresearch-cli
 
 ```powershell
 py -3.11 -m venv .venv
-..venvScriptspython.exe -m pip install -c requirements-verified.txt -e ".[dev]"
-..venvScriptsmedresearch.exe doctor
+.\.venv\Scripts\python.exe -m pip install -c requirements-verified.txt -e ".[dev]"
+.\.venv\Scripts\medresearch.exe doctor
 ```
 
 </details>
@@ -104,7 +104,7 @@ Current input limits include **20 MiB per upload**, **100 PDF pages**, **30 mega
 | Assess verification and provenance | [Validation](VALIDATION.md) · [Report interpretation](docs/OPERATIONS.md#report-interpretation) · [Audit](AUDIT.md) |
 | Handle private data | [Security](SECURITY.md) · [License](LICENSE) |
 
-[Report a software issue](https://github.com/rvnsre/medresearch-cli/issues/new) using synthetic fixtures and redacted diagnostics. Never include real patient documents, identifiers or private report exports.
+[Report a software issue](https://github.com/rvnsre/Medical-CLI/issues/new) using synthetic fixtures and redacted diagnostics. Never include real patient documents, identifiers or private report exports.
 
 ---
 
